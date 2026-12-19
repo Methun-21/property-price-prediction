@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,60:0E3A5C,100:00D4FF&height=190&section=header&text=Property%20Price%20Prediction&fontSize=42&fontColor=E6EDF7&fontAlignY=38&desc=California%20Housing%20%C2%B7%20Linear%20Regression%20%26%20XGBoost&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Property Price Prediction"/>
+
+</div>
+
 # Property Price Prediction
 
 Predicts California housing prices using machine learning models — **Simple Linear Regression**, **Multiple Linear Regression**, and **XGBoost** — including end-to-end exploratory data analysis, preprocessing, visualization, and model evaluation with RMSE and R².
@@ -49,6 +55,24 @@ Predicts California housing prices using machine learning models — **Simple Li
 | Simple Linear Regression | 84,209.01 | 0.46 |
 | Multiple Linear Regression | 70,060.52 | 0.63 |
 | XGBoost Regressor | Best Performance *(see notebook output)* | — |
+
+---
+
+## Visualizations
+
+<div align="center">
+
+| Correlation Heatmap | Target Price Distribution |
+| :---: | :---: |
+| <img src="docs/correlation_heatmap.png" width="420" alt="Correlation Heatmap"/> | <img src="docs/price_distribution.png" width="420" alt="Price Distribution"/> |
+
+<br/>
+
+**XGBoost — Actual vs. Predicted House Values**
+
+<img src="docs/xgboost_predictions.png" width="620" alt="XGBoost Actual vs Predicted"/>
+
+</div>
 
 ---
 
