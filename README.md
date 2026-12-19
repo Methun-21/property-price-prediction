@@ -1,89 +1,77 @@
-# Property-price-prediction
-# 🏡 Property Price Prediction
+# Property Price Prediction
 
-This project predicts California housing prices using machine learning models such as Simple Linear Regression, Multiple Linear Regression, and XGBoost. It includes end-to-end data analysis, visualization, model building, and evaluation using performance metrics like RMSE and R².
+Predicts California housing prices using machine learning models — **Simple Linear Regression**, **Multiple Linear Regression**, and **XGBoost** — including end-to-end exploratory data analysis, preprocessing, visualization, and model evaluation with RMSE and R².
 
----
-
-## 📁 Dataset
-
-- **Source:** California Housing Dataset (`housing.csv`)
-- **Features:**  
-  - Longitude, Latitude  
-  - Housing Median Age  
-  - Total Rooms, Total Bedrooms  
-  - Population, Households  
-  - Median Income  
-  - Ocean Proximity (categorical)  
-- **Target:** Median House Value
+![Python](https://img.shields.io/badge/Python-3-3776AB?style=flat-square&logo=python&logoColor=white)
+![XGBoost](https://img.shields.io/badge/ML-XGBoost-189AB4?style=flat-square)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Regression-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
 ---
 
-## ⚙️ Tech Stack
+## Dataset
+
+- **File:** `datafile.csv` (California Housing Dataset)
+- **Features:**
+  - `longitude`, `latitude`
+  - `housing_median_age`
+  - `total_rooms`, `total_bedrooms`
+  - `population`, `households`
+  - `median_income`
+  - `ocean_proximity` (categorical)
+- **Target:** `median_house_value`
+
+---
+
+## Tech Stack
 
 - **Language:** Python
-- **Libraries:**
-  - Data Handling: `pandas`, `numpy`
-  - Visualization: `matplotlib`, `seaborn`
-  - Machine Learning: `scikit-learn`, `xgboost`
+- **Data Handling:** `pandas`, `numpy`
+- **Visualization:** `matplotlib`, `seaborn`
+- **Machine Learning:** `scikit-learn`, `xgboost`
 
 ---
 
-## 📊 Workflow
+## Workflow
 
-1. **Data Loading and Exploration**
-   - Checked data structure, missing values, data types.
-   - Visualized distributions and correlations using heatmaps and scatter plots.
-
-2. **Data Cleaning**
-   - Imputed missing values (`total_bedrooms`) with median.
-   - One-hot encoded the `ocean_proximity` feature.
-
-3. **Feature Engineering**
-   - Selected important numerical and categorical features.
-   - Split dataset into training and testing sets.
-
-4. **Model Building**
-   - ✅ Simple Linear Regression
-   - ✅ Multiple Linear Regression
-   - ✅ XGBoost Regressor
-
-5. **Model Evaluation**
-   - Metrics used:
-     - **RMSE (Root Mean Squared Error)**
-     - **R² Score (Coefficient of Determination)**
+1. **Data Loading & Exploration** — Inspected schema, missing values, data types, distributions, and correlations using heatmaps and scatter plots.
+2. **Data Cleaning** — Imputed missing `total_bedrooms` values with the median and one-hot encoded `ocean_proximity`.
+3. **Feature Engineering** — Selected numerical and categorical features and split into training and test sets.
+4. **Model Building** — Trained Simple Linear Regression, Multiple Linear Regression, and XGBoost Regressor.
+5. **Model Evaluation** — Compared models using **RMSE** and **R² Score**.
 
 ---
 
-## 📈 Results
+## Results
 
-| Model                  | RMSE       | R² Score |
-|------------------------|------------|----------|
-| Simple Linear Regression | 84209.01   | 0.46     |
-| Multiple Linear Regression | 70060.52 | 0.63     |
-| XGBoost Regressor         | ✅ *Best Performance* (value varies) ✅ |
-
----
-
-## 🎯 Conclusion
-
-- **Multiple Linear Regression** improved performance over Simple Linear.
-- **XGBoost** delivered the best accuracy, proving the power of ensemble techniques for regression tasks.
-- The model can help real estate companies or data analysts estimate housing prices based on location and demographic data.
+| Model | RMSE | R² Score |
+| :--- | :---: | :---: |
+| Simple Linear Regression | 84,209.01 | 0.46 |
+| Multiple Linear Regression | 70,060.52 | 0.63 |
+| XGBoost Regressor | Best Performance *(see notebook output)* | — |
 
 ---
 
-## 🚀 Future Work
+## Getting Started
 
-- Add hyperparameter tuning (GridSearchCV)
-- Implement Random Forest or SVR for comparison
-- Deploy as a web app using Flask/Streamlit
+```bash
+git clone https://github.com/Methun-21/property-price-prediction.git
+cd property-price-prediction
+pip install pandas numpy matplotlib seaborn scikit-learn xgboost jupyter
+jupyter notebook Property_price_prediction.ipynb
+```
 
 ---
 
-## 🙋‍♂️ Author
+## Future Work
 
-**Methunraj A.**  
-B.Tech | SRM Institute of Science and Technology  
-[LinkedIn](https://www.linkedin.com/in/methunraj-a-6a5aa932a) | [Email](mailto:methunraja7393@gmail.com)
+- Add hyperparameter tuning (`GridSearchCV` / `RandomizedSearchCV`)
+- Benchmark Random Forest and SVR
+- Deploy as a web app with Flask or Streamlit
 
+---
+
+## Author
+
+**Methunraj A** — B.Tech CSE, SRM Institute of Science and Technology  
+[GitHub](https://github.com/Methun-21) · [LinkedIn](https://www.linkedin.com/in/methunraj-a-6a5aa932a/) · [Email](mailto:methunraja7393@gmail.com)
